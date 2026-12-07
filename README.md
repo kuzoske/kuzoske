@@ -19,9 +19,10 @@ I also do write-ups for THM courses I've done; Cloud Security Studies; Cybersecu
 
 ---------------------------------------
 
-**<ins>Tools I use in my Personal Projects: Wazuh SIEM        </ins>** 
+**<ins>Tools I use in my Personal Projects: </ins>** Wazuh SIEM        
 
 
+---------------------------------------
 ---------─── ⋆⋅ ☾⋅⋆ ───---------
 
 ꗞ Blog (WHERE I POST MY FULL WRITE-UPS) : i'll add later
