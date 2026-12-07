@@ -17,6 +17,7 @@ I also do write-ups for THM courses I've done; Cloud Security Studies; Cybersecu
 
 
 ------ ━━━━⊱⋆⊱·✶·⊰⋆⊰━━━━---------
+
 **Fun facts about me:**
 - I've directed a play and acted in some !!
 - I was also an assistant director for an Indie Film.
