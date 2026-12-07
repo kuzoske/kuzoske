@@ -7,13 +7,15 @@ I run a home lab (Ubuntu, Wazuh, VMWare) on an old laptop & PC; and write up on 
 
 I also do write-ups for THM courses I've done; Cloud Security Studies; Cybersecurity books; and everything else that I decide to learn on that day.
 
-</u>**Recent write-ups**</u>
-- WIP
+**Currently working on:** Wazuh SIEM + custom detections for my home lab
 
-</u>**Tools I use in my Personal Projects:** WIP</u>
+**<ins>Recent write-ups</ins>**
+- 
+
+**<ins>Tools I use in my Personal Projects:</ins>** 
 
 
-ꗞ Blog: WIP
+ꗞ Blog: 
 
 
 
