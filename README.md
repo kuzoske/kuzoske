@@ -27,7 +27,7 @@ I also do write-ups for THM courses I've done; Cloud Security Studies; Cybersecu
 
 
 ---------------------------------------
-ꗞ Write-up Blog : i'll add later
+**ꗞ Write-up Blog :** i'll add later
 
 
 
