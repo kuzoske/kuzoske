@@ -13,7 +13,7 @@ I also do write-ups for THM courses I've done; Cloud Security Studies; Cybersecu
 </u>**Tools I use in my Personal Projects:** WIP</u>
 
 
-📝ᯓꗞ Blog: WIP
+ꗞ Blog: WIP
 
 
 
