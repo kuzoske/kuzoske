@@ -7,7 +7,10 @@ I run a home lab (Ubuntu, Wazuh, VMWare) on an old laptop & PC; and write up on 
 
 I also do write-ups for THM courses I've done; Cloud Security Studies; Cybersecurity books; and everything else that I decide to learn on that day.
 
-**Currently working on:** Wazuh SIEM + custom detections for my home lab
+--------- ━━━━⊱⋆⊱·✶·⊰⋆⊰━━━━---------
+
+**Currently working on:** 
+☆ Wazuh SIEM + custom detections for my home lab
 
 ---------------------------------------
 
@@ -16,11 +19,11 @@ I also do write-ups for THM courses I've done; Cloud Security Studies; Cybersecu
 
 ---------------------------------------
 
-**<ins>Tools I use in my Personal Projects:</ins>** 
+**<ins>Tools I use in my Personal Projects: Wazuh SIEM        </ins>** 
 
 
----------------------------------------
-ꗞ Blog (WHERE I POST MY FULL WRITE-UPS) : 
+---------─── ⋆⋅ ☾⋅⋆ ───---------
+ꗞ Blog (WHERE I POST MY FULL WRITE-UPS) : i'll add later
 
 
 
