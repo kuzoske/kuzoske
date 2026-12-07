@@ -20,7 +20,7 @@ wip
 
 
 ---------------------------------------
-ꗞ Blog: 
+ꗞ Blog (WHERE I POST MY FULL WRITE-UPS) : 
 
 
 
