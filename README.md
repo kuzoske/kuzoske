@@ -15,17 +15,16 @@ I also do write-ups for THM courses I've done; Cloud Security Studies; Cybersecu
 ---------------------------------------
 
 **<ins>Recent write-ups</ins>**
-- Something
+☆ Something
 
 ---------------------------------------
 
-**<ins>Tools I use in my Personal Projects: </ins>** Wazuh SIEM        
+**<ins>Tools I use in my Personal Projects:</ins>** 
+☆ Wazuh SIEM        
 
 
 ---------------------------------------
----------─── ⋆⋅ ☾⋅⋆ ───---------
-
-ꗞ Blog (WHERE I POST MY FULL WRITE-UPS) : i'll add later
+ꗞ Write-up Blog : i'll add later
 
 
 
@@ -35,7 +34,7 @@ I also do write-ups for THM courses I've done; Cloud Security Studies; Cybersecu
 ------ ━━━━⊱⋆⊱·✶·⊰⋆⊰━━━━---------
 
 **Fun facts about me:**
-- I've directed a play and acted in some !!
+- I've directed a play and acted in some 
 - I was also an assistant director for an Indie Film.
 - I like comics (My favorites are Green Lantern (not obvious), Animal Man, Deadman, Swamp Thing, and possibly Doom Patrol)
 - I draw in my free time
