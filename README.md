@@ -7,12 +7,13 @@ I run a home lab (Ubuntu, Wazuh, VMWare) on an old laptop & PC; and write up on 
 
 I also do write-ups for THM courses I've done; Cloud Security Studies; Cybersecurity books; and everything else that I decide to learn on that day.
 
-**Recent write-ups**
+</u>**Recent write-ups**</u>
 - WIP
 
-**Tools I use in my Personal Projects:** WIP
+</u>**Tools I use in my Personal Projects:** WIP</u>
 
-ᯓꗞ Blog: WIP
+
+📝ᯓꗞ Blog: WIP
 
 
 ------ ━━━━⊱⋆⊱·✶·⊰⋆⊰━━━━---------
