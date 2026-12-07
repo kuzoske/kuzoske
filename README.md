@@ -21,4 +21,5 @@ I also do write-ups for THM courses I've done; Cloud Security Studies; Cybersecu
 - I was also an assistant director for an Indie Film.
 - I like comics (My favorites are Green Lantern (not obvious), Animal Man, Deadman, Swamp Thing, and possibly Doom Patrol)
 - I draw in my free time
+
 ------ ━━━━⊱⋆⊱·✶·⊰⋆⊰━━━━---------
