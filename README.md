@@ -12,7 +12,7 @@ I also do write-ups for THM courses I've done; Cloud Security Studies; Cybersecu
 ---------------------------------------
 
 **<ins>Recent write-ups</ins>**
-wip
+- Something
 
 ---------------------------------------
 
