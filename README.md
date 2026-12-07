@@ -9,12 +9,17 @@ I also do write-ups for THM courses I've done; Cloud Security Studies; Cybersecu
 
 **Currently working on:** Wazuh SIEM + custom detections for my home lab
 
+---------------------------------------
+
 **<ins>Recent write-ups</ins>**
 wip
+
+---------------------------------------
 
 **<ins>Tools I use in my Personal Projects:</ins>** 
 
 
+---------------------------------------
 ꗞ Blog: 
 
 
